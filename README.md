@@ -13,7 +13,7 @@
 </p>
 
 > [!TIP]
-> **Open to software engineering roles from 16 August 2027** — especially where I can ship AI products end to end in technology, finance, banking or consulting. Reach me at [daniel.maksimovic01@gmail.com](mailto:daniel.maksimovic01@gmail.com).
+> **Open to software engineering roles from 12 August 2027** — especially where I can ship AI products end to end in technology, finance, banking or consulting. Reach me at [daniel.maksimovic01@gmail.com](mailto:daniel.maksimovic01@gmail.com).
 
 I design and build secure, reliable AI-enabled software end to end: from requirements and process modeling to back-end services, RAG and agentic LLM systems, and React front ends. Hands-on experience from industry roles, internships, teaching and research.
 
