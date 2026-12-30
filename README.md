@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Daniel 👋</h1>
 
 <p align="center">
-  <strong>Software Engineer · AI & Full-Stack Development</strong><br>
-  MSc Computer Science, University of Zurich (<em>summa cum laude</em>) · Switzerland
+  <strong>MSc in Computer Science, summa cum laude</strong><br>
+  University of Zurich · Switzerland
 </p>
 
 <p align="center">
