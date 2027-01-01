@@ -1,137 +1,95 @@
-<h1 align="center">Hi, I'm Daniel 👋</h1>
+# Daniel Maksimovic
 
-<p align="center">
-  <strong>MSc in Computer Science, summa cum laude</strong><br>
-  University of Zurich · Switzerland
-</p>
+**MSc in Computer Science, summa cum laude**<br>
+University of Zurich
 
-<p align="center">
-  <a href="https://danielmaksimovic.com/en"><img alt="Website" src="https://img.shields.io/badge/Website-475569?style=for-the-badge"></a>
-  <a href="https://www.linkedin.com/in/daniel-maksimovic/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
-  <a href="mailto:daniel.maksimovic01@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge"></a>
-  <a href="https://gitlab.com/daniel-maksimovic"><img alt="GitLab" src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge"></a>
-</p>
+Available from August 12, 2027. In civilian service until then.
 
-> [!TIP]
-> **Open to software engineering roles from 12 August 2027** — especially where I can ship AI products end to end in technology, finance, banking or consulting. Reach me at [daniel.maksimovic01@gmail.com](mailto:daniel.maksimovic01@gmail.com).
+Experience at Eraneos and Ergon Informatik. Based in Zofingen, Switzerland.
 
-I design and build secure, reliable AI-enabled software end to end: from requirements and process modeling to back-end services, RAG and agentic LLM systems, and React front ends. Hands-on experience from industry roles, internships, teaching and research.
+[danielmaksimovic.com](https://danielmaksimovic.com/en), [LinkedIn](https://www.linkedin.com/in/daniel-maksimovic/), [GitLab](https://gitlab.com/daniel-maksimovic), [daniel.maksimovic01@gmail.com](mailto:daniel.maksimovic01@gmail.com)
 
-- 🎓 **MSc Computer Science, University of Zurich** — graduated 2026, *summa cum laude*
-- 🤖 **Master's thesis at Ergon Informatik** — a multi-agent AI teammate for software engineering and DevOps, evaluated with nine developers
-- 🏢 **Two years at Eraneos** — developer on SafeGPT, Eraneos' privacy-compliant AI platform, and builder of a RAG advisory chatbot from concept to MVP
-- 🧑‍🏫 **Right now** — Swiss civilian service (Zivildienst), currently as a teaching assistant
+## Agentic AI as a team member
 
-## Featured work
+For my master's thesis with Ergon Informatik in 2026, I built a multi-agent system that works as a shared member of a development team. An orchestrator coordinates specialized agents for coding, automated testing, pull-request review and log analysis. Deterministic controls limit what the agents may do, and a person approves the plan and the review.
 
-### Agentic AI System in Software Engineering
+I drew 26 requirements from a literature review, 11 practitioner interviews and a workshop. Nine software professionals evaluated the prototype over three weeks. The thesis resulted in 13 design principles for bringing agentic AI into development teams and was graded 5.75 / 6.0. [Read the case study](https://danielmaksimovic.com/en/work/agentic-ai-thesis)
 
-*Master's thesis · University of Zurich × Ergon Informatik AG · Feb – Jul 2026 · Grade 5.75/6.0*
+## Projects
 
-An AI system that works as a shared member of a software team rather than one developer's personal assistant. An orchestrator coordinates specialized agents for coding, testing, pull-request review and log analysis, connected to Jira and Bitbucket. Together with Ergon's engineers I gathered requirements, integrated the system into a sandbox environment and evaluated it over three weeks with nine developers, measuring its impact on developer productivity and human–AI collaboration.
+AI products, platforms and services, built independently and in teams.
 
-**Stack:** Agentic AI · LLMs · multi-agent orchestration · Jira · Bitbucket
+### SafeGPT
 
-### SafeGPT · Eraneos
+Eraneos Switzerland AG, 2025 to 2026
 
-*Developer in an international Scrum team · Eraneos Switzerland AG*
+The internal Eraneos platform for privacy-compliant access to models from OpenAI, Anthropic and Google. In it, colleagues create and share prompt libraries, workspaces and assistants. I worked on all three as part of an international Scrum team. My own code includes server-side access checks for shared prompts, error handling for streamed answers and token-based chunking of spreadsheets for RAG. I also gave live demos and ran a modular training program for it. [Read the case study](https://danielmaksimovic.com/en/work/eraneos)
 
-Eraneos' internal, privacy-compliant AI assistant platform: a secure multi-model chat solution that runs LLMs from several providers (e.g. Google Gemini and Anthropic Claude) inside a controlled environment. I contributed features, bug fixes and security improvements across the back end and front end, with code reviews in GitLab:
+### Business Network Advisor
 
-- **RAG pipeline:** token-based chunking of spreadsheet documents
-- **Security:** server-side authorization checks for shared prompt collections
-- **Reliability:** error handling for streamed responses
-- **Users:** presentations, live demos, use cases with sales and back office, and a modular training program
+Eraneos Switzerland AG, 2024 to 2026
 
-**Stack:** Python · FastAPI · PostgreSQL + pgvector · React · TypeScript · Vite · GitLab
+An AI chatbot that helps consultants without network expertise find network solutions. I built it from concept to a working MVP with a locally run LLM and presented it in live demos. [Read the case study](https://danielmaksimovic.com/en/work/eraneos#chapter-2)
 
-### [Nexa Platform](https://github.com/nexa-platform/nexa-platform)
+### Nexa
 
-*Master's project in a team of four · University of Zurich · piloted for two weeks with licensed therapists*
+Master's project, University of Zurich, 2025
 
-A therapist-centric no-code platform to design, supervise and evaluate AI counseling agents. Therapists create counseling plans and reusable exercises, configure client-facing chatbots (including document uploads), assign GAD-7 questionnaires, and review journals and transcribed meetings with AI summaries. A therapist assistant ("Eliza"), interaction monitoring with harmful-content alerts and client-activity dashboards support supervision. Built with a Design Thinking (Double Diamond) and agile process.
-
-**Stack:** Java 21 · Spring Boot · PostgreSQL · Hibernate · TypeScript · React · Vite · MUI · OpenAPI Generator · Docker · Kubernetes · GitHub Actions · SonarCloud<br>
-**LLMs:** Gemma 3 12B self-hosted at UZH and Azure OpenAI GPT-4.1 (Sweden Central)
-
-### Business Network Advisor · Eraneos
-
-*Built end to end, from concept to MVP · Eraneos Switzerland AG*
-
-An AI advisory chatbot for optimizing business networks, with RAG-based document retrieval, conversation memory and context-driven dialogue logic. It runs on locally hosted Llama models (AnythingLLM, LM Studio) and uses SCION for secure data transmission. Presented in live demos to Eraneos' TMT community.
-
-**Stack:** React · Vite · Java · Spring Boot · Llama · RAG · SCION
+A full-stack, no-code platform on which therapists design, supervise and evaluate AI chatbots for their clients. Built in a team of four and piloted with licensed therapists. [Code on GitHub](https://github.com/nexa-platform/nexa-platform)
 
 ### More projects
 
-| Project | What it is | Stack |
-| :--- | :--- | :--- |
-| **No-code AI chatbot builder**<br><sub>BSc thesis · Grade 5.5/6.0</sub> | A click-and-drop environment that lets non-technical users build educational or therapeutic chatbots and embed them in web applications. | React · Spring Boot · Node.js · GCP · SonarCloud |
-| **License server for Consor Universal**<br><sub>Internship · Consor AG</sub> | Spring Boot license server with a REST API for Consor Universal, a standard software solution for insurers in Switzerland and Germany. | Java · Spring Boot |
-| **Swiss equity token**<br><sub><a href="https://github.com/BlockchainPresence">Blockchain Presence</a></sub> | Extended an open-source ERC-20 contract for tokenizing Swiss shares along the CMTA blueprint, with a comprehensive Hardhat test suite. | Solidity · Hardhat · JavaScript |
-| **Taboo Online**<br><sub>UZH Software Praktikum · team of 4 · <a href="https://github.com/sopra-fs23-group-05/Client">client</a> · <a href="https://github.com/sopra-fs23-group-05/Server">server</a></sub> | Real-time multiplayer Taboo with lobbies, team chat, a buzzer, invite links and QR codes. | React · Spring Boot · WebSockets · JUnit · Google Cloud |
+- **Chatbots without code**, bachelor's thesis, 2024, graded 5.5 / 6.0<br>
+  A no-code environment in which people without a technical background build AI chatbots and embed them in web apps.
+- **Swiss Equity Token**, bachelor's seminar with [Blockchain Presence](https://github.com/BlockchainPresence), 2024<br>
+  An open-source token template, extended in line with the CMTA blueprint for tokenizing shares of Swiss corporations.
+- **License server**, internship at Consor AG, 2023<br>
+  A Spring Boot server with a REST API for Consor Universal, a standard software solution for insurers in Switzerland and Germany.
+- **Word-guessing game**, study project in a team of four, 2023<br>
+  A real-time multiplayer game, joined by link, code or QR code. Code on GitHub: [client](https://github.com/sopra-fs23-group-05/Client) and [server](https://github.com/sopra-fs23-group-05/Server).
 
 ## Experience
 
-- **Teaching Assistant (Swiss civilian service)** · Schule Pfaffnau · *Aug 2026 – present*<br>
-  Supporting teachers and pupils in daily lessons, lesson preparation and classroom ICT, until February 2027
-- **Software Engineer (Working Student, 20%)** · Eraneos Switzerland AG · *Sep 2024 – Sep 2026*<br>
-  SafeGPT and the Business Network Advisor; evaluated Azure deployment options (App Service, AKS, AI Foundry, AI Search, Entra ID); presented SafeGPT in live demos and ran a training program
-- **Master's Thesis** with Ergon Informatik AG · *Feb – Jul 2026*<br>
-  Agentic AI system for software engineering and DevOps workflows
-- **Teaching Assistant, Business Informatics II** · University of Zurich · *Aug 2025 – Jan 2026*<br>
-  Tutorials for ~80 students; designed and graded BPMN process-modeling exercises; exam preparation
-- **Teacher, Computer Science & AI** · Logiscool Switzerland · *Aug 2024*<br>
-  CS and AI classes for ~30 students, including machine learning and ethical AI use
-- **Software Engineer Intern (Java)** · Consor AG · *Jul – Sep 2023*<br>
-  License server for Consor Universal in Spring Boot; first experience with Docker, Jenkins and Kubernetes
-- **Computer Science Intern** · FHNW · *Jul 2019*<br>
-  Sensor-based Android app; ported Python logic to Android
-
-## Research
-
-- **Joining Forces for AI-based Customer Feedback Management** · Information Systems Seminar Conference, UZH, 2025 · Grade 6.0/6.0<br>
-  Benchmarked 20 AI-enabled customer-feedback-management platforms by AI-role breadth and human–AI collaboration intensity, then combined a literature review with CEO interviews into a governance model for human–AI co-creation.
-- **Hybrid Human–AI Teams in Digital Leadership: A Comprehensive Literature Review** · University of Zurich, 2025 · Grade 6.0/6.0<br>
-  Surveyed 80+ peer-reviewed studies to map challenges such as trust, communication and role ambiguity, and proposed ethical-governance and algorithmic-leadership guidelines.
+- **Swiss civilian service**, August 2026 to August 2027<br>
+  Teaching assistant at Schule Pfaffnau until February 2027, then a software engineering placement at the University of Zurich
+- **Eraneos Switzerland AG**, September 2024 to September 2026<br>
+  Software Engineer, working student
+- **Ergon Informatik AG**, February to July 2026<br>
+  Master's thesis
+- **University of Zurich**, August 2025 to January 2026<br>
+  Teaching assistant for Wirtschaftsinformatik II (Business Informatics II), supporting 86 bachelor's and master's students in business process modeling
+- **Consor AG**, July to September 2023<br>
+  Software Engineer intern, Java
+- **Further experience**, 2019 to 2024<br>
+  Case studies at Ergon, Deloitte and Accenture, teaching at Logiscool Switzerland and Kantonsschule Zofingen, and an internship at FHNW
 
 ## Education
 
-- **MSc Computer Science, University of Zurich** · 2024 – 2026<br>
-  Major in Information Systems, minor in Informatics · final GPA 5.5/6.0, *summa cum laude*<br>
-  Thesis: *Development and Integration of an Agentic AI System in Software Engineering* (with Ergon Informatik, 5.75/6.0)
-- **BSc Computer Science, University of Zurich** · 2021 – 2024<br>
-  Major in Information Systems, minor in Banking & Finance<br>
-  Thesis: *Development of a No-Code/Click-and-Drop Environment for the Development of AI-Chatbots* (5.5/6.0)
+Every grade is on the Swiss scale, where 6 is the highest.
 
-**Certificates:** SAP Business ByDesign · Adcubum Syrius · Celonis Rising Star – Automation · Microsoft Startup Challenge
+- **MSc in Computer Science**, University of Zurich, 2024 to 2026<br>
+  5.5 / 6.0, summa cum laude. Major in Information Systems, minor in Informatics.
+- **BSc in Computer Science**, University of Zurich, 2021 to 2024<br>
+  Magna cum laude. Major in Information Systems, minor in Banking and Finance.
+- **Matura, Swiss Baccalaureate**, Kantonsschule Zofingen, 2017 to 2021<br>
+  Top of the class in mathematics.
 
-<sub>All grades use the Swiss scale, where 6.0 is the highest.</sub>
+### Research papers
 
-## Tech stack
+- **Joining Forces for AI-based Customer Feedback Management**, University of Zurich, 2025, graded 6.0 / 6.0<br>
+  A benchmark of 20 AI-enabled customer feedback platforms, with CEO interviews, and a governance model for human-AI co-creation.
+- **Hybrid Human-AI Teams in Digital Leadership: A Comprehensive Literature Review**, University of Zurich, 2025<br>
+  A review of more than 80 peer-reviewed studies, with guidelines for ethical governance and algorithmic leadership.
 
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,py,fastapi,ts,js,react,vite,nodejs,postgres,solidity,azure,gcp,docker,kubernetes,githubactions,gitlab,jenkins,gradle,git,pytorch,tensorflow&perline=11&theme=dark">
-  <img alt="Java, Spring, Python, FastAPI, TypeScript, JavaScript, React, Vite, Node.js, PostgreSQL, Solidity, Azure, Google Cloud, Docker, Kubernetes, GitHub Actions, GitLab, Jenkins, Gradle, Git, PyTorch, TensorFlow" src="https://skillicons.dev/icons?i=java,spring,py,fastapi,ts,js,react,vite,nodejs,postgres,solidity,azure,gcp,docker,kubernetes,githubactions,gitlab,jenkins,gradle,git,pytorch,tensorflow&perline=11&theme=light">
-</picture>
-</p>
+## Skills
 
-| Area | Tools |
-| :--- | :--- |
-| **Languages** | Java · Python · TypeScript · JavaScript · SQL · C · C++ · C# · Solidity |
-| **Back end** | Spring Boot · FastAPI · Node.js · PostgreSQL · pgvector · Hibernate |
-| **Front end** | React · Vite · MUI · HTML/CSS |
-| **AI** | LLMs · RAG · AI agents · Azure OpenAI · local models (Llama, Gemma) · PyTorch · TensorFlow |
-| **Cloud & DevOps** | Azure · GCP · Docker · Kubernetes · GitHub Actions · Jenkins · Gradle · Git · CI/CD |
-| **Quality & security** | JUnit · Mockito · Jest · SonarCloud · authentication & authorization · encryption · SCION |
-| **Process & enterprise** | Scrum · SAFe · BPMN · process mining (Celonis) · SAP · Microsoft Dynamics · ERPsim |
+- **Programming**: Java, Python, TypeScript, JavaScript, SQL
+- **Back end and web**: Spring Boot, FastAPI, REST APIs, WebSockets, PostgreSQL, pgvector, React
+- **AI**: LLM integration (Anthropic Claude, Llama), RAG, multi-agent systems (Google ADK, LangChain4j, A2A Protocol)
+- **Cloud and DevOps**: Docker, Kubernetes, Azure, Google Cloud, CI/CD (GitHub Actions, Jenkins), Git, Gradle
+- **Testing and tools**: JUnit, Mockito, Vitest, Jest, GitLab, Bitbucket, Jira
+- **Methods**: Scrum, requirements engineering, BPMN
+- **Training**: Celonis Rising Star (Automation), Adcubum Syrius
+- **Languages**: German (native), English (professional proficiency), French (good)
 
-🗣️ German (native) · English (professional) · French (good)
-
----
-
-<p align="center">
-  The fastest way to reach me is <a href="mailto:daniel.maksimovic01@gmail.com">daniel.maksimovic01@gmail.com</a>. More about me on <a href="https://danielmaksimovic.com/en">danielmaksimovic.com</a>.
-</p>
-
+[Every skill and where I used it](https://danielmaksimovic.com/en#skills)
